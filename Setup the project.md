@@ -6,20 +6,20 @@ Download the latest [Eclipse Modeling Tools] and install additional features:
 
 ## Setup the workspace
 * Clone the cdo-server repo and import all projects
-* Set the target platform to ch.flatland.cdo.targetplatform
+* Set the target platform to `ch.flatland.cdo.targetplatform`
 
-## Create keystore
+#### Create keystore
 RSA Key for SSL (https)
 
     keytool -keystore PATH_to_keystore\keystore -alias flatland -genkey -keyalg RSA
 
 
-## Trust cert for ldaps
+#### Trust cert for ldaps (optional)
 
     keytool -import -alias flatlandldaps -file <PATH>ldaps.crt -keystore PATH_to_keystore\keystore
 
 
-### Xcore Gen Model Annotations
+## Xcore Gen Model Annotations
 
     @GenModel(featureDelegation="Dynamic",
        rootExtendsClass="org.eclipse.emf.internal.cdo.CDOObjectImpl",
