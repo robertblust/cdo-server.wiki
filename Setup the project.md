@@ -5,7 +5,7 @@ Download the latest [Eclipse Modeling Tools] and install additional features:
 * m2e - Extensions Development Support
 
 ## Setup the workspace
-* Clone the cdo-server repo and import all projects
+* Clone the cdo-server repo and import all projects as maven projects
 * Set the target platform to `ch.flatland.cdo.targetplatform`
 
 #### Create keystore
