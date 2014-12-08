@@ -1,5 +1,6 @@
 ## Required (prefered) IDE
 Download the latest [Eclipse Modeling Tools] and install additional features:
+* EMF - Eclipse Modeling Framework Xcore SDK
 * Xtext complete SDK
 * m2e - Maven Integration for Eclipse
 * m2e - Extensions Development Support
