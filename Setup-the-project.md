@@ -1,5 +1,8 @@
 ## Required (preferred) IDE
-Download the latest [Eclipse Modeling Tools] and install additional features:
+Download the latest [Eclipse Modeling Tools] and install additional features: (Help > Install New Software...)
+
+Luna - http://download.eclipse.org/releases/luna
+
 * EMF - Eclipse Modeling Framework Xcore SDK
 * Xtext complete SDK
 * m2e - Maven Integration for Eclipse
