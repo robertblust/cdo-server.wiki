@@ -1,4 +1,4 @@
-## Required (prefered) IDE
+## Required (preferred) IDE
 Download the latest [Eclipse Modeling Tools] and install additional features:
 * EMF - Eclipse Modeling Framework Xcore SDK
 * Xtext complete SDK
